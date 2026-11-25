@@ -1,32 +1,36 @@
 {
-  "version": 3,
-  "versionName": "5.7.0 hook fix",
+  "version": 7,
+  "versionName": "v15",
   "files": [
     {
       "name": "game_base.apk",
-      "size": 82782609,
-      "sha256": "d95249375e36880561f7fd7e432c324c04e4cc9141367c4624739f210438cfdd"
+      "size": 112540231,
+      "sha256": "edcebc13cab6edd77a99ff05ed112a0f45bd24f293d6f2875a5267fab8d71052",
+      "url": "https://github.com/Nextstars1/msmclient/releases/download/v7/game_base.apk"
     },
     {
       "name": "game_split_arm64.apk",
-      "size": 26751734,
-      "sha256": "223ed985727498fb6cce27427e331851627d3bf06d86d5e59075425229f28560"
+      "size": 25240239,
+      "sha256": "7f74c2266abc033977e34614d6574b8bad6ea5a282a9b23982295f695126f68d",
+      "url": "https://github.com/Nextstars1/msmclient/releases/download/v7/game_split_arm64.apk"
     },
     {
       "name": "game_split_hdpi.apk",
-      "size": 259230,
-      "sha256": "0d309705329f99794e822a42c5e77f9a32a5f27827e4550ef60afd89d80b0387"
+      "size": 324448,
+      "sha256": "ae89a7ca6b230b1d1288f192876119009f0fc7f914688c8000d33714cef78a0b",
+      "url": "https://github.com/Nextstars1/msmclient/releases/download/v7/game_split_hdpi.apk"
     },
     {
       "name": "game_split_pt.apk",
       "size": 24922,
-      "sha256": "03164eef87bb51e68e801705d6113a010322e027f1f6ca7d604f6fdd4682c21b"
+      "sha256": "93f4b475ff7757db65c443c2d44b3564f7dee6137e787600802840f2560b2a1f",
+      "url": "https://github.com/Nextstars1/msmclient/releases/download/v7/game_split_pt.apk"
     },
     {
       "name": "game_split_assets.apk",
-      "size": 384956990,
-      "sha256": "81aaa461a812051789d233a0e14384ca5e8f9ccb90225928855476ed3d7c674a",
-      "url": "https://github.com/Nextstars1/msmclient/releases/download/v3/game_split_assets.apk"
+      "size": 401841649,
+      "sha256": "08ade79aade8675b20890e22900e1393790c887853dc0d87334843cc69107eaa",
+      "url": "https://github.com/Nextstars1/msmclient/releases/download/v7/game_split_assets.apk"
     }
   ]
 }
